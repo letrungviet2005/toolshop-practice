@@ -21,10 +21,13 @@ Cấu hình URL qua BASE_URL, API_URL và ROUTE_PREFIX trong .env; biến môi t
 - tests/buoi1/test_b1_pom.py: 9 trường hợp kiểm thử B1.1-B1.7, gồm hai chiều sắp xếp giá.
 - B1.8: đếm product-name để đối chiếu số vị trí cần sửa trước và sau POM; không có test bổ sung.
 
-Nhánh bài giải của lớp có tại remote lop. Cập nhật riêng bài buổi 1 theo hướng dẫn:
+Repo cá nhân: https://github.com/letrungviet2005/toolshop-practice.
+
+Remote `origin` trỏ đến repo cá nhân; `upstream` trỏ đến repo lớp.
+Nhánh bài giải của lớp có tại `upstream/bai-giai`. Cập nhật riêng bài buổi 1 theo hướng dẫn:
 
 ```powershell
-git fetch lop
-git diff HEAD lop/bai-giai -- pages tests/buoi1/test_b1_pom.py
-git checkout lop/bai-giai -- pages tests/buoi1/test_b1_pom.py
+git fetch upstream
+git diff HEAD upstream/bai-giai -- pages tests/buoi1/test_b1_pom.py
+git checkout upstream/bai-giai -- pages tests/buoi1/test_b1_pom.py
 ```
